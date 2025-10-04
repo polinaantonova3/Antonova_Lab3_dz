@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Antonova_Lab3_dz", "Antonova_Lab3_dz.csproj", "{1BC1A834-E6F2-44D1-8B0A-87A9E4CDEBD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BC1A834-E6F2-44D1-8B0A-87A9E4CDEBD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BC1A834-E6F2-44D1-8B0A-87A9E4CDEBD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BC1A834-E6F2-44D1-8B0A-87A9E4CDEBD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BC1A834-E6F2-44D1-8B0A-87A9E4CDEBD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DA24269-423C-40E8-8041-36987067EFF3}
+	EndGlobalSection
+EndGlobal
